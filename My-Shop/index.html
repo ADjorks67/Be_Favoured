@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Be Favored - What you want, how you want it  </title>
+        <meta name="description" content="Quality lifestyle and home essentials for your home, business, and special moments. Based in Accra, Ghana.">
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+
+    <body>
+        <header class="site-header">
+            <div class="container nav">
+                <a href="index.html" class="logo"><img src="images/logo.png" alt="Be Favored Logo"></a>
+                <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+                <nav class="nav-links">
+                    <a href="index.html" aria-current="page">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="#about">About</a>
+                </nav>
+                <button class="cart-btn" data-cart-open aria-label="Open cart">
+                    Cart <span class="badge" data-cart-count>0</span>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="container hero-inner">
+                    <div class="hero-text">
+                        <h1>Lifestyle and home essentials, beautifully chosen</h1>
+                        <p class="lead">Drinkware, ceramics, glassware and executive gifts for your home, your business and the moments worth marking.</p>
+                        <div class="hero-action">
+                            <a href="shop.html" class="btn">Shop the collection</a>
+                            <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-art" aria-hidden="true">
+                        <div><img src="images/diary-gift-set.jpg" alt=""></div>
+                        <div><img src="images/matcha-set.jpg" alt=""></div>
+                        <div><img src="images/black-steel-tumbler.jpg" alt=""></div>
+                    </div>
+                </div>
+            </section>
+
+            	<section class="perks">
+				  <div class="container	perks-grid">
+					<div><strong>Same-day dispatch</strong><span> On	orders placed before 4pm</span></div>
+					<div><strong>Free pickup</strong><span> Safeway Plaza, La, Accra</span></div>
+					<div><strong>Pay your way</strong><span> Mobile	money, Visa	or Mastercard</span></div>
+				</div>
+		</section>
+
+        <section class="featured" id="featured">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Bestsellers</h2>
+                    <a href="shop.html" class="link">View all</a>
+                </div>
+                <div class="grid" id="featured-grid"></div>
+            </div>
+        </section>  
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Shop by Category</h2>
+                </div>
+                <div class="category-grid" id="category-grid"></div>
+            </div>
+        </section>   
+        <section class="section" id="about">
+            <div class="container about">
+              <h2>About Be Favored</h2>
+                <p>Quality	pieces	for	your	home,	business	and	special	moments:	beautifully	designed,	carefully	selected	and	priced	so	you	
+                   can enjoy them. Order online, on	WhatsApp, or visit	our	shop	in	La,	Accra.. Our mission is to provide quality products that enhance your everyday life and create memorable experiences.</p>
+            </div>   
+        
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <p> Safeway Plaza, Maale Dada Street, La, Accra<br> 055 763 0061 / 055 763 0062<br>Mon-Fri 10am-7pm, Sat 10am-5pm. Closed on Sundays and holidays.</p>
+                <p>&copy; <span id="year"></span> Be Favored. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <script	src="js/products.js"></script>
+        <script	src="js/cart.js"></script>
+        <script	src="js/home.js"></script>
+
+        <div class="overlay" data-cart-close></div>
+        <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+            <div class="cart-head">
+                <h2>Your cart</h2>
+                <button class="icon-btn" data-cart-close aria-label="Close cart">x</button>
+            </div>
+            <ul class="cart-items" id="cart-items"></ul>
+            <div class="cart-foot">
+                <p class="cart-total"><span>Total</span><strong id="cart-total">₵0.00</strong></p>
+                <button class="btn btn-block" data-checkout>Order on Whatsapp</button>
+            </div>
+
+        
+
+        
+    </body>
+</html>

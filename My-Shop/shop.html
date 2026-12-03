@@ -1,0 +1,81 @@
+<!DOCTYPE	html>
+<html	lang="en">
+<head>
+<meta	charset="UTF-8">
+<meta	name="viewport"	content="width=device-width,	initial-scale=1.0">
+<title>Shop	—	Be	Favored</title>
+<meta	name="description"	content="Browse	the	full	Be	Favored	collection.">
+<link	rel="stylesheet"	href="css/styles.css">
+</head>
+<body>
+
+    <header	class="site-header">
+		<div class="container	nav">
+				<a	href="index.html"	class="logo"><img	src="images/logo.png"	alt="Be	Favored"	height="38"></a>
+				<button	class="nav-toggle"	aria-label="Toggle	menu">☰</button>
+				<nav	class="nav-links">
+						<a	href="index.html">Home</a>
+						<a	href="shop.html"	aria-current="page">Shop</a>
+						<a	href="index.html#about">About</a>
+				</nav>
+				<button	class="cart-btn"	data-cart-open	aria-label="Open	cart">
+						Cart	<span	class="badge"	data-cart-count>0</span>
+				</button>
+		</div>
+</header>
+
+<main>
+		<section	class="page-head">
+				<div	class="container">
+						<h1>The	collection</h1>
+						<p	class="lead">Everything	in	one	place.	Filter,	search	and-sort.</p>
+				</div>
+		</section>
+
+        	<section	class="section">
+				<div	class="container">
+						<div	class="toolbar">
+								<div	class="chips"	id="filters"></div>
+								<div	class="toolbar-right">
+										<input	type="search"	id="search"	placeholder="Search	products…"	aria-label="Search	products">
+										<select	id="sort"	aria-label="Sort	products">
+												<option	value="featured">Featured</option>
+												<option	value="price-asc">Price:	low	to	high</option>
+												<option	value="price-desc">Price:	high	to	low</option>
+												<option	value="name">Name	A–Z</option>
+										</select>
+								</div>
+						</div>
+						<p	class="result-count"	id="result-count"></p>
+						<div	class="grid"	id="product-grid"></div>
+				</div>
+		</section>
+</main>
+
+<footer	class="site-footer">
+		<div	class="container">
+				<p>Safeway	Plaza,	Maale	Dada	Street,	La,	Accra<br>055	763	0061	/	055	763	0063<br>Mon-Fri	10am-7pm,	Sat	10am-5pm.	Closed	
+                  Sundays	and	holidays.</p>
+				<p>&copy;	<span	id="year"></span>	Be	Favored.	All	rights	reserved.</p>
+		</div>
+</footer>
+
+<script	src="js/products.js"></script>
+<script	src="js/cart.js"></script>
+<script	src="js/shop.js"></script>
+
+<div class="overlay" data-cart-close></div>
+        <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+            <div class="cart-head">
+                <h2>Your cart</h2>
+                <button class="icon-btn" data-cart-close aria-label="Close cart">x</button>
+            </div>
+            <ul class="cart-items" id="cart-items"></ul>
+            <div class="cart-foot">
+                <p class="cart-total"><span>Total</span><strong id="cart-total">₵0.00</strong></p>
+                <button class="btn btn-block" data-checkout>Order on Whatsapp</button>
+            </div>
+</body>
+</html>
+
+
